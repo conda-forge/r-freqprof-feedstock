@@ -3,7 +3,7 @@
 
 package:
   name: r-freqprof
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a409b4e24b302e9aa9d41833f4935177639f7606aad6b299834f0b5a061116fb
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
